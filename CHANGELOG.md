@@ -2,6 +2,13 @@
 
 History of the Wiom iOS design skills. The skills state only the current rules; provenance, baselines, audit rounds, Android code references and earlier open questions live here. Moved text is kept word for word.
 
+## 2 Dec 2026
+
+- **iOS team: app conventions** (Akshit Verma, PR #8):
+  - Copy lives in the app's string catalogs (one per feature, plus a shared one). The app repo decides which catalog a key lives in. Earlier text said one shared `Localizable.xcstrings` with the same keys as Android.
+  - D24 gap marker: a `// TODO` citing the ticket, written in the app repo's comment format (was `// TODO(IOS-123): …`).
+  - Requested skills, not yet written: chat bubbles and chat surfaces, server-driven pages, Wiom share sheet (D11).
+
 ## 27 Nov 2026
 
 - **iOS team review applied** (Akshit Verma, 26 Nov 2026):
