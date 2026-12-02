@@ -136,7 +136,7 @@ All illustrative. Keyboard per field: `wiom-ios-input-fields` §6.
 | Mbps, broadband, FUP, latency | Telecom jargon | What the user can do with it |
 | A refund promise | Only where the product truly refunds; the booking fee is **not** returned on cancel | The product's real terms |
 
-The live app still has some of these (for example कृपया); they are fixed in the shared string catalog, never on one platform only.
+The live app still has some of these (for example कृपया); they are fixed in the string catalogs on both platforms, never on one platform only.
 
 ## 8. Paused or recovering service
 
