@@ -74,7 +74,7 @@ If the design shows an icon that isn't in Material Icons Round:
 
 1. Don't draw, trace, or substitute an SF Symbol.
 2. Ask the design team for the asset (`ic_wiom_<name>`).
-3. Report the missing asset and leave only a ticketed `// TODO(IOS-123): …` at the integration point. Do not substitute a help glyph for a meaningful icon.
+3. Report the missing asset and leave only a `// TODO` citing the ticket, written in the app repo's comment format at the integration point. Do not substitute a help glyph for a meaningful icon.
 
 ---
 

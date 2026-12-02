@@ -30,7 +30,7 @@ English-only rules live in [english-copy-rules.md](english-copy-rules.md) (D48).
 | LC-B script | No Devanagari in an English string. No Latin word in a Hindi string when the glossary has a Hindi word for it. |
 | LC-P no path | No Hindi literal outside the string catalog. Copy hard-coded in a view has no English path. |
 | LC-R empty | No empty string on a slot that renders. Exception: two languages split a sentence differently, for example a Hindi suffix with no English twin. |
-| UI-06 storage | No literal text in code. Hindi and English keys move together in the shared string catalog, and in server-driven JSON (`strings.hi` / `strings.en`). |
+| UI-06 storage | No literal text in code. Hindi and English values of a key move together in the app's string catalogs, and in server-driven JSON (`strings.hi` / `strings.en`). |
 | Server copy | When the server sends copy (`info.message.hi` / `.en`), show it as sent for the current language. Never build copy by parsing a raw `msg`. |
 | Tests | Changing copy means regenerating the expected-copy test files. Tests read copy from the app; never paste copy into a test. |
 

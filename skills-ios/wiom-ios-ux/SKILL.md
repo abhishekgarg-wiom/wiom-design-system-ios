@@ -5,7 +5,7 @@ description: "Wiom UX and copy rules for the SwiftUI iOS customer app: Hindi-fir
 
 # Wiom UX for the iOS customer app
 
-**The iPhone app is the Android app.** Same flows, same screens, same components, same copy (one shared string catalog). This skill holds the UX and copy rules both apps follow; the `wiom-ios-*` component skills say how each part looks; [`../wiom-ios-foundations/references/decisions.md`](../wiom-ios-foundations/references/decisions.md) says where iOS behaviour differs (gestures, keyboard, accessibility).
+**The iPhone app is the Android app.** Same flows, same screens, same components, same copy (the same Hindi and English text in the app's string catalogs). This skill holds the UX and copy rules both apps follow; the `wiom-ios-*` component skills say how each part looks; [`../wiom-ios-foundations/references/decisions.md`](../wiom-ios-foundations/references/decisions.md) says where iOS behaviour differs (gestures, keyboard, accessibility).
 
 
 **Copy rule (D39):** never rewrite existing string-catalog copy. Agents may propose a change; Abhishek Garg approves new or changed copy. The guidance in this skill applies to **new** copy only. Copy in these files is illustrative (D25).
@@ -105,7 +105,7 @@ No "limited time", countdowns, flashing buttons, red urgency, or fake scarcity. 
 - **Motion:** `wiom-ios-motion` owns usage; Reduce Motion keeps every state meaningful without movement.
 - **Safe areas and keyboard:** surfaces own device-safe layout and field visibility; the sticky CTA follows D19.
 - **Haptics:** none.
-- **Copy:** from the shared string catalog (`Localizable.xcstrings`), same keys and text as Android. No hard-coded strings; no iOS-only rewording. Fixes to copy are made in the catalog so both apps change together.
+- **Copy:** from the app's string catalogs, with the same Hindi and English text as Android. The app repo decides which catalog a key lives in (for example one per feature, plus one for strings several features share). No hard-coded strings; no iOS-only rewording. Fixes to copy are made in the catalog and on Android together.
 - **Dynamic Type:** Hindi copy is longer and taller; every screen is checked in Hindi and English at default, xxxLarge and accessibility3 (`wiom-ios-foundations/references/typography.md`).
 - **VoiceOver:** copy is written to be heard as well as read: button labels make sense alone; errors are announced; "9+" style text has a spoken form in the catalog.
 - **Length (D44):** limits are grapheme clusters (`String.count`). They are targets for system-drafted copy: when the copy AI writes a string, it fits the component's limit. Approved copy may exceed it; the UI grows or wraps, never truncates where the skill says grow.

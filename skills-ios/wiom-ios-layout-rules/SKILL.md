@@ -32,7 +32,7 @@ Replaces `wiom-compose-layout-rules` for iOS. Tokens: `wiom-ios-foundations`. Co
 1. **Parents own gaps.** `VStack(spacing: Wiom.Spacing.s16)` between siblings. Mixed gaps: nest stacks, or use an explicit `Spacer().frame(height:)` with a token.
 2. **Children own only their inner padding**, as the component skill defines.
 3. **No `.offset` for layout.** Offset moves the drawing but not the hit area or the neighbours. Allowed only inside animations.
-4. **No raw numbers.** Every spacing, size, radius and border value is a token. Exceptions: `0`, `.infinity`, the dialog's `312` max, and component geometry explicitly documented as an open token gap. Preserve that geometry inside the design-system module with a real ticketed TODO; never create a token to hide the gap.
+4. **No raw numbers.** Every spacing, size, radius and border value is a token. Exceptions: `0`, `.infinity`, the dialog's `312` max, and component geometry explicitly documented as an open token gap. Preserve that geometry inside the design-system module with a `// TODO` citing the ticket, written in the app repo's comment format; never create a token to hide the gap.
 5. **No negative padding.** Overlap is drawn with `ZStack` / `.overlay` and alignment.
 
 ## 4. Variants never change size

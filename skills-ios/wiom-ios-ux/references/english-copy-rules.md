@@ -76,7 +76,7 @@ Hindi's dash is often a comma in English, and `।` has no equivalent.
 
 Hindi and English move together:
 
-1. **The shared string catalog** (`Localizable.xcstrings`, same keys as Android): the Hindi and English values of a key change in the same edit.
+1. **The app's string catalogs** (the app repo decides which catalog a key lives in): the Hindi and English values of a key change in the same edit.
 2. **Server-driven pages**: SDUI JSON `strings.hi` / `strings.en`.
 
 No hard-coded UI text in code (`Text("…")` with a literal); every string comes from the catalog or the server.

@@ -59,7 +59,7 @@ description: "Wiom DS V2 foundation tokens and rules for the iOS customer app in
 
 ## 3. Cross-foundation rules
 
-1. **Tokens only.** No hex, no raw point sizes for type, spacing, radius, border or shadow in feature code. No eyedropping from Figma, no "closest token". No token fits? Report the gap to the design team and the iOS lead; in code only `// TODO(IOS-123): …` with a ticket.
+1. **Tokens only.** No hex, no raw point sizes for type, spacing, radius, border or shadow in feature code. No eyedropping from Figma, no "closest token". No token fits? Report the gap to the design team and the iOS lead; in code only a `// TODO` citing the ticket, written in the app repo's comment format.
 2. **Border or shadow, never both.** Flat → 1 pt border; elevated → shadow, no border.
 3. **Filled means no border.** Checked checkbox, on switch and filled button: the fill is the edge. Selected chips retain the explicit border specified by `wiom-ios-tabs-filters`.
 4. **Radius matches the shape.** The border follows the component radius; nested radius = outer − padding.
